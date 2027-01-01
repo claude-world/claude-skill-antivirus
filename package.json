@@ -43,7 +43,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "adm-zip": "^0.6.1",
+    "adm-zip": "^0.7.2",
     "chalk": "^6.0.1",
     "commander": "^15.0.0",
     "inquirer": "^14.2.4",
